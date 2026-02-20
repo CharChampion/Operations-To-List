@@ -1,0 +1,12 @@
+li = ["mango", "banana", "orange", "apple"]
+print(li[2])
+print(li[2:5])
+li.append("dragonfruit")
+print(li)
+li.remove("apple")
+li.pop()
+print(len(li))
+li.reverse()
+print(li)
+li.sort()
+print(li)
